@@ -104,6 +104,8 @@ dev-util/ltrace-0.7.91
 
 dev-util/shunit2
 
+dev-util/visual-regexp-3.2
+
 dev-vcs/git-flow-20120925
 
 dev-vcs/git-merge-changelog-20120413
